@@ -21,11 +21,6 @@ keywords:
   - SNAP retailers
   - network accessibility
   - Chicago
-citation:
-  type: report
-  publisher: University of Pennsylvania
-  version: "v1.0.0"
-  url: https://emmanuelsampson-prog.github.io/grocery-access-chicago/
 google-scholar: true
 ---
 

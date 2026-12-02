@@ -139,11 +139,6 @@ keywords:
   - SNAP retailers
   - network accessibility
   - Chicago
-citation:
-  type: report
-  publisher: University of Pennsylvania
-  version: "{D['version']}"
-  url: {SITE}
 google-scholar: true
 ---
 '''
