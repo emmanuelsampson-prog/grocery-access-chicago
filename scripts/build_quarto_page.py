@@ -124,7 +124,9 @@ def main():
 title: "Grocery Closures and Neighborhood Access in Chicago"
 subtitle: "{D['subtitle']}"
 author:
-  - name: "{D['author']}"
+  - name:
+      given: "Emmanuel Amissah"
+      family: "Sampson"
     affiliations:
       - name: "Stuart Weitzman School of Design, University of Pennsylvania"
 date: 2026-11-17

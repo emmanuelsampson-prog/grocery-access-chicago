@@ -2,7 +2,9 @@
 title: "Grocery Closures and Neighborhood Access in Chicago"
 subtitle: "Historical evidence and before and after comparisons 2021–2025"
 author:
-  - name: "Emmanuel Amissah Sampson"
+  - name:
+      given: "Emmanuel Amissah"
+      family: "Sampson"
     affiliations:
       - name: "Stuart Weitzman School of Design, University of Pennsylvania"
 date: 2026-11-17
