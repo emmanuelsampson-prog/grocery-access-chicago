@@ -16,9 +16,10 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / '_site'
+QUARTO = sys.argv[sys.argv.index('--quarto') + 1] if '--quarto' in sys.argv else 'quarto'
 
 subprocess.run([sys.executable, str(ROOT / 'scripts/build_quarto_page.py')], check=True, cwd=ROOT)
-subprocess.run(['quarto', 'render'], check=True, cwd=ROOT)
+subprocess.run([QUARTO, 'render'], check=True, cwd=ROOT)
 for name in ['index.html', 'search.json', 'sitemap.xml', 'robots.txt']:
     shutil.copyfile(SITE / name, ROOT / name)
 if (ROOT / 'site_libs').exists():
