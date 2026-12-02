@@ -12,3 +12,8 @@ dist/
 *.tar.gz
 *.zip
 
+
+/.quarto/
+/_site/
+
+**/*.quarto_ipynb

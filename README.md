@@ -38,12 +38,14 @@ python scripts/execute_notebooks.py
 python -m unittest discover -s tests
 python scripts/build_report.py
 python scripts/build_explorer.py
-python scripts/build_site.py
+python scripts/publish_site.py
 ```
+
+The public website is a Quarto page generated from the same narrative as the reports. Install [Quarto](https://quarto.org/docs/get-started/), then run `python scripts/publish_site.py` to rebuild `index.qmd`, render it and place the finished page at the repository root, which GitHub Pages serves. Use `quarto preview` to check it locally.
 
 On Windows activate `.venv\Scripts\activate` instead. The source download includes a ~244 MB historical Illinois OSM extract and streams national ACS tables to retain Cook County records. Allow several GB of memory for graph preparation. Downloads are cached and checksummed. The routing cache is invalidated by input-coordinate or network changes. If kernel sockets are unavailable, `python scripts/execute_notebooks.py --inprocess` executes the actual notebook cells with IPython and captures outputs. Execution metadata identifies the backend used.
 
-The checked-in processed data and derived network support rerunning the analysis without downloading the raw national inputs. The GitHub Release package includes the processed inputs and all four derived street-graph files. The same graph files are also available individually in the release. To reproduce the PDF, export the generated Word file with LibreOffice or Word; the supplied PDF was rendered from that same Word document. Website assets are built into `dist/`. All ten main figures and six explorer map pairs are generated with Matplotlib. The website and reports share one narrative in `scripts/publication_content.py`. Publication status and version come from `publication.json`.
+The checked-in processed data and derived network support rerunning the analysis without downloading the raw national inputs. The GitHub Release package includes the processed inputs and all four derived street-graph files. The same graph files are also available individually in the release. To reproduce the PDF, export the generated Word file with LibreOffice or Word; the supplied PDF was rendered from that same Word document. All ten main figures and six explorer map pairs are generated with Matplotlib. The website and reports share one narrative in `scripts/publication_content.py`. Publication status and version come from `publication.json`.
 
 ## Data and interpretation
 
